@@ -20,4 +20,4 @@ webtunnel.properties.targetUp = `if ping -c 1 -w 3 -q ${webtunnel.host} >/dev/nu
 webtunnel.propertiesUpdateInterval = 30
 ```
 
-What happens is that every 30 seconds (as defined in `webtunnel.propertiesUpdateInterval`) a shell command will run that runs a single `ping` to the target system (`${webtunnel.host}`), wait up to 3 seconds for a response, and if a response was received, returns `true`, otherwise `false`.
+What happens is that every 30 seconds (as defined in `webtunnel.propertiesUpdateInterval`) a shell command will run that sends a single `ping` to the target system (`${webtunnel.host}`), waits up to 3 seconds for a response, and if a response was received, returns `true`, otherwise `false`.
